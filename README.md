@@ -7,14 +7,15 @@ I am a Computer Engineering graduate with a strong interest in software developm
 ---
 
 ## About Me
-
-- Bachelor's Degree in Computer Engineering
-- Passionate about Software Development and Web Applications
-- Experience in Front-End and Back-End Development
-- Digital Marketing and Social Media Management
-- Marketing & Restaurant Manager at Valbona River Hotel
-- Based in Tirana, Albania
-
+- Bachelor's Degree in Computer Engineering – Epoka University
+- Full-Stack Web Development (Front-End & Back-End)
+- Software Development using Java, C#, Python, JavaScript and SQL
+- ASP.NET Core, REST APIs, Database Management and Web Technologies
+- UI/UX Design, Responsive Web Design and Figma
+- Digital Marketing, Social Media Management and Content Creation
+- IT Specialist at Nexephal Management
+- Previous experience in Marketing & Restaurant Management at Valbona River Hotel
+- Based in Tirana, Albania | Open to International & Remote Opportunities
 ---
 
 ## Technical Skills
