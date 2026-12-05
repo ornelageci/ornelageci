@@ -1,6 +1,6 @@
 # Hi, I'm Ornela Geci
 
-### Computer Engineering Graduate | Software Developer | Web Developer | Digital Marketing Specialist
+| Full-Stack Software Developer | Frontend & Backend Engineering | Web & Application Development | UI/UX Design
 
 I am a Computer Engineering graduate with a strong interest in software development, web technologies, UI/UX design, and digital marketing. I enjoy building practical solutions that combine technology with user experience while continuously expanding my technical knowledge.
 
